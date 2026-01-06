@@ -1,12 +1,17 @@
+# What Is JavaScript and How It Works in the Browser? (A Simple Guide)
+
 ## Introduction
 
 If you’re starting your journey as a web developer, JavaScript is one word you’ll hear everywhere.
 
 But beginners often ask:
-- [What exactly is JavaScript?](#what-is-javascript)
-- [How is it different from HTML and CSS?](#js-vs-html-vs-css)
-- [Where does JavaScript actually run?](#where-does-javascript-run)
-- [What happens inside the browser when JavaScript code executes?](#how-javascript-works-in-the-browser)
+- [What Is JavaScript and How It Works in the Browser? (A Simple Guide)](#what-is-javascript-and-how-it-works-in-the-browser-a-simple-guide)
+  - [Introduction](#introduction)
+  - [What Is JavaScript?](#what-is-javascript)
+  - [JS vs HTML vs CSS](#js-vs-html-vs-css)
+  - [Where Does JavaScript Run?](#where-does-javascript-run)
+  - [How JavaScript Works in the Browser?](#how-javascript-works-in-the-browser)
+  - [Conclusion](#conclusion)
 
 In this blog, we’ll answer all these questions in simple language, without jargon, and with real-world clarity.
 
